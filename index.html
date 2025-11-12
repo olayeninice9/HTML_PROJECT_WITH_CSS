@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        body{font-family:Arial, Helvetica, sans-serif;}
+
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+     <header>
+         <nav>
+            <ul>
+                <li> <a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li> <a href="#work">Work</a></li>
+                <li> <a href="Resume">Resume</a></li>
+                <li> <a href="contact">Contact</a></li>
+            </ul>
+         </nav>
+     </header>
+
+     <!-- Main Content -->
+      <main>
+        <!-- Home Section  -->
+         <section id="home">
+            <h1>Welcome to my Portfolio</h1>
+            <p> Welcome to my portfolio — a curated collection of my creative works that reflect my journey as a graphic designer. Here, you will find a range of projects spanning both personal and client-based designs, from branding and digital illustrations to collaborations with other creatives. Each piece represents a unique exploration of visual storytelling, design thinking, and creative problem-solving. Whether it is an independent project or a collaborative effort, every work here showcases my dedication to crafting visuals that communicate, inspire, and engage. </p>
+            <img src="./Screenshot 2025-10-05 161746.png" alt="Profile Picture">
+        </section>
+
+        <!-- About Section  -->
+         <section id="about">
+            <h2>About Me</h2>
+            <p>I am a passionate graphic designer with a strong focus on creating meaningful, visually striking, and purposeful designs that tell stories. My creative journey began with a love for visual expression and problem-solving, and over time it evolved into a full-fledged pursuit of design as both an art and a language. I have worked on a wide range of projects, from brand identity design and digital illustrations to collaborative works that merge creativity, culture, and communication.
+            
+            My design philosophy is centered around clarity, emotion, and intentionality — I believe every element in a composition should serve a purpose, evoke a feeling, or communicate an idea. I enjoy experimenting with color, layout, and typography to find that balance between creativity and function. Whether I am designing independently or working as part of a team, my goal is always to create visuals that not only look good but also resonate deeply with the audience.
+            
+            Beyond graphic design, I am also exploring web development as a way to expand my creative boundaries. Learning how design interacts with code has opened a new dimension for me — one where aesthetics meet interactivity and storytelling becomes more immersive. I see this as the next chapter in my creative evolution: bridging design and technology to craft digital experiences that inspire, inform, and engage.
+            
+            Ultimately, I am driven by curiosity, creativity, and a constant desire to grow. Every project I work on is a new opportunity to learn, refine my craft, and contribute something unique to the visual world around me.</p>
+
+            <!-- Adding Video Element --> 
+             <video controls>
+                <source src="./Screen Recording 2025-10-05 145110.mp4" type="">
+             </video>
+         </section>
+
+         <!-- Work Section  -->
+          <section id="work">
+            <h2>My Work</h2>
+            <!-- Using a list for project -->
+             <ul>
+                <li>Project 1: FROM CITY TO MEGA CITY BOOK LUNCH EVENT BRANDING</li>
+                <li>Project 2: Celebrating A Titan Event Branding</li>
+                <li>Project 3: MARVEL INTERNATIONAL SCHOOL</li>
+             </ul>
+             <img src="./HRM, OBA ABDULWASIU OMOGBOLAHAN LAWAL, CON.jpg" alt="Project 1 Screenshot">
+            </section>
+
+            <!-- Resume Section -->
+             <section>
+                 <table>
+                     <thead>
+                         <tr>
+                             <th>Year</th>
+                        <th>Role</th>
+                        <th>Company</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2023-2025</td>
+                        <td>Senior Designer</td>
+                        <td>Creative Workflow</td>
+                    </tr>
+                    <tr>
+                        <td>2021-2023</td>
+                        <td>Junior Designer</td>
+                        <td>Quramo Publishing</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contact Section -->
+         <section id="contact">
+            <h2>Contact Me</h2>
+            <!-- HTML Form -->
+             <form action="#" method="post">
+                 <label for="name">Name</label>
+                 <input type="text" id="name" name="name" required>
+                 
+                 <label for="email">Email</label>
+                 <input type="email" id="email" name="email" required>
+                 
+                 <label for="message">Message</label>
+                 <textarea name="message" id="message" rows="10"></textarea>
+                 
+                 <button type="submit">Send Message</button>
+            </form>
+        </section>
+      </main>
+
+      <!-- Page Footer -->
+       <footer>
+        <p> copy@2025 My Portfolio. All rights reserved. </p>
+       </footer>
+</body>
+</html>
